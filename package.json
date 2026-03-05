@@ -1,0 +1,16 @@
+{
+  "name": "discord-pegasus",
+  "version": "1.0.0",
+  "description": "",
+  "main": "asa_query_bridge.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "asa-query": "^0.1.0"
+  }
+}
